@@ -3,6 +3,12 @@
 The app that connects your own Claude and your own Blender to your Moson account. Version in `desktop/VERSION`;
 each version below becomes the GitHub release notes (scripts/publish_helper.sh).
 
+## 0.4.0 · 2026-12-10
+- **Installs Blender for you.** If your computer has no Blender and you choose to render on your own Blender, Moson
+  Helper downloads Blender 4.4.3 from blender.org, checks it against blender.org's checksum and installs it in its
+  own folder (no admin needed). Moson's website shows the progress as it goes. A Blender you already have is always
+  used first; Install Blender in the menu does the same by hand.
+
 ## 0.3.0 · 2026-12-10
 - **Windows:** Moson Helper for Windows 10 and 11. One file: run it and it installs itself (no admin needed),
   starts at login and sits in the notification area by the clock. Uninstall from Settings > Apps.
