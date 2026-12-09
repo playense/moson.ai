@@ -3,6 +3,13 @@
 The app that connects your own Claude and your own Blender to your Moson account. Version in `desktop/VERSION`;
 each version below becomes the GitHub release notes (scripts/publish_helper.sh).
 
+## 0.4.3 · 2026-12-10
+- **A simpler menu.** It shows just what matters: which Moson account you're signed in as, whether Claude is
+  directing a film right now, and whether Blender is rendering (and which shot). Logs and version details moved out
+  of the way (Mac: hold Option when you open the menu; Windows: Details).
+- **Renders on your own Blender work with moson.ai on Mac.** Blender's built-in Python had no trusted certificates,
+  so the render connection to moson.ai failed; it now uses the system's.
+
 ## 0.4.2 · 2026-12-10
 - **Only one Moson Helper runs at a time.** Opening a second copy (for example straight from Downloads) no longer
   puts a second M in the menu bar: it says Moson Helper is already running. The copy in Applications always wins.
