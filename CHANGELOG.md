@@ -3,6 +3,10 @@
 The app that connects your own Claude and your own Blender to your Moson account. Version in `desktop/VERSION`;
 each version below becomes the GitHub release notes (scripts/publish_helper.sh).
 
+## 0.4.4 · 2026-12-10
+
+- Mac: Start Moson Helper at login is on by default (set once on first launch from Applications; turning it off stays off). Windows already did this.
+
 ## 0.4.3 · 2026-12-10
 - **A simpler menu.** It shows just what matters: which Moson account you're signed in as, whether Claude is
   directing a film right now, and whether Blender is rendering (and which shot). Logs and version details moved out
