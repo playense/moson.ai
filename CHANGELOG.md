@@ -3,6 +3,10 @@
 The app that connects your own Claude and your own Blender to your Moson account. Version in `desktop/VERSION`;
 each version below becomes the GitHub release notes (scripts/publish_helper.sh).
 
+## 0.4.5 · 2026-12-10
+
+- The menu-bar / tray M animates while something is working (your Claude on a task, a render on your Blender, Blender installing): the M lights up stroke by stroke and the dot glows at the end. Still when idle.
+
 ## 0.4.4 · 2026-12-10
 
 - Mac: Start Moson Helper at login is on by default (set once on first launch from Applications; turning it off stays off). Windows already did this.
