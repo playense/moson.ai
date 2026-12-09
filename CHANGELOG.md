@@ -3,6 +3,10 @@
 The app that connects your own Claude and your own Blender to your Moson account. Version in `desktop/VERSION`;
 each version below becomes the GitHub release notes (scripts/publish_helper.sh).
 
+## 0.4.2 · 2026-12-10
+- **Only one Moson Helper runs at a time.** Opening a second copy (for example straight from Downloads) no longer
+  puts a second M in the menu bar: it says Moson Helper is already running. The copy in Applications always wins.
+
 ## 0.4.1 · 2026-12-10
 - **Mac download is now a disk image.** Open `Moson-Helper-mac.dmg` and drag Moson Helper onto Applications. The disk
   image and the app are both signed and notarized by Apple.
