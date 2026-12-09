@@ -3,6 +3,10 @@
 The app that connects your own Claude and your own Blender to your Moson account. Version in `desktop/VERSION`;
 each version below becomes the GitHub release notes (scripts/publish_helper.sh).
 
+## 0.4.1 · 2026-12-10
+- **Mac download is now a disk image.** Open `Moson-Helper-mac.dmg` and drag Moson Helper onto Applications. The disk
+  image and the app are both signed and notarized by Apple.
+
 ## 0.4.0 · 2026-12-10
 - **Installs Blender for you.** If your computer has no Blender and you choose to render on your own Blender, Moson
   Helper downloads Blender 4.4.3 from blender.org, checks it against blender.org's checksum and installs it in its
