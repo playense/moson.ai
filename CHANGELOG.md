@@ -3,6 +3,11 @@
 The app that connects your own Claude and your own Blender to your Moson account. Version in `desktop/VERSION`;
 each version below becomes the GitHub release notes (scripts/publish_helper.sh).
 
+## 0.6.3 · 2026-12-11
+
+- **The right Blender, always.** Install Blender asks Moson which version it renders with (5.2 LTS now) even before you connect, instead of installing the newest Blender. If your own Blender is another version, the helper gets Moson's copy by itself; yours stays as it is.
+- After a Blender update, rendering carries on with the new Blender straight away (no restart needed).
+
 ## 0.6.2 · 2026-12-11
 
 - **Disconnect works properly.** Disconnecting a person in the helper now removes this computer from their account on Moson too. If it was their only computer, Moson's director and cloud take over (uses credits). If Moson can't be reached, the person stays until you try again.
