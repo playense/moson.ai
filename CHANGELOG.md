@@ -3,6 +3,17 @@
 The app that connects your own Claude and your own Blender to your Moson account. Version in `desktop/VERSION`;
 each version below becomes the GitHub release notes (scripts/publish_helper.sh).
 
+## 0.6.1 · 2026-12-11
+
+- **Add a Moson user…** connects a person on moson.ai straight away (no choice of server).
+- Everything in 0.6.0: several computers per account, the people connected to this computer with Claude and Blender badges, and films that take turns.
+
+## 0.6.0 · 2026-12-11
+
+- **Several computers, several people.** Connect more than one computer to your Moson account: shots are shared between every computer that's ready, so a film renders faster. Pause one computer any time from the menu or on the site.
+- **People connected to this computer.** One Mac or PC can work for several Moson users. The menu lists them with their photo, what the computer is doing for each, and badges for Claude and Blender. Hover a person for their films, the Render with Blender and Direct with Claude switches, Open, and Disconnect. With more than 3 people, **More…** opens a window with everyone (Mac).
+- **Films take turns.** When someone has several films rendering, their computers take one shot from each film in turn, so a short film doesn't wait behind a long one.
+
 ## 0.5.0 · 2026-12-11
 
 - **Blender 5.2 LTS.** Moson now renders every shot with one Blender series, set by Moson (5.2 LTS now), so shots from different computers and the cloud look the same. The helper uses the copy of that series on your computer (its own first). If your Blender is another version, the menu shows **Update Blender to 5.2.5…** (or press Update in Moson's Blender window) and the helper installs Moson's own copy from blender.org. Your own Blender stays as it is.
