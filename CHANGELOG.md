@@ -3,6 +3,11 @@
 The app that connects your own Claude and your own Blender to your Moson account. Version in `desktop/VERSION`;
 each version below becomes the GitHub release notes (scripts/publish_helper.sh).
 
+## 0.5.0 · 2026-12-11
+
+- **Blender 5.2 LTS.** Moson now renders every shot with one Blender series, set by Moson (5.2 LTS now), so shots from different computers and the cloud look the same. The helper uses the copy of that series on your computer (its own first). If your Blender is another version, the menu shows **Update Blender to 5.2.5…** (or press Update in Moson's Blender window) and the helper installs Moson's own copy from blender.org. Your own Blender stays as it is.
+- Renders wait while an update is needed, then carry on by themselves.
+
 ## 0.4.5 · 2026-12-10
 
 - The menu-bar / tray M animates while something is working (your Claude on a task, a render on your Blender, Blender installing): the M lights up stroke by stroke and the dot glows at the end. Still when idle.
