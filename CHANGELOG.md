@@ -3,6 +3,13 @@
 The app that connects your own Claude and your own Blender to your Moson account. Version in `desktop/VERSION`;
 each version below becomes the GitHub release notes (scripts/publish_helper.sh).
 
+## 0.6.2 · 2026-12-11
+
+- **Disconnect works properly.** Disconnecting a person in the helper now removes this computer from their account on Moson too. If it was their only computer, Moson's director and cloud take over (uses credits). If Moson can't be reached, the person stays until you try again.
+- **Add a Moson user** knows when that person is already connected, and stops waiting when they press Not now or close the page. There's a Cancel item while it waits.
+- Simpler menu: Blender and Claude are chosen on the site, so the switches are gone from the helper.
+- The menu-bar M no longer keeps animating after Blender finishes installing.
+
 ## 0.6.1 · 2026-12-11
 
 - **Add a Moson user…** connects a person on moson.ai straight away (no choice of server).
