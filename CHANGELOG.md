@@ -3,6 +3,10 @@
 The app that connects your own Claude and your own Blender to your Moson account. Version in `desktop/VERSION`;
 each version below becomes the GitHub release notes (scripts/publish_helper.sh).
 
+## 0.6.5 · 2026-12-14
+
+- **Sign in to Claude works again.** It opens Terminal with Anthropic's sign-in straight away (it did nothing on some Macs). Install Claude Code opens the same way. If Terminal can't open, the helper says what to run.
+
 ## 0.6.4 · 2026-12-12
 
 - **Update alerts.** When a newer Moson Helper is out, the helper tells you once and shows **Update Moson Helper…** in its menu, which opens the download.
