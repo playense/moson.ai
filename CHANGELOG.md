@@ -3,6 +3,10 @@
 The app that connects your own Claude and your own Blender to your Moson account. Version in `desktop/VERSION`;
 each version below becomes the GitHub release notes (scripts/publish_helper.sh).
 
+## 0.7.1 · 2026-12-24
+
+- **Several films at once.** Your Claude now works on every film that's waiting, each in its own session, at the same time: a message on one film no longer waits for another film's step to finish. With more than one computer, the films are shared between them. A computer that's short of memory takes no new film until it has room. When your Claude plan reaches its usage limit, they all wait for it to reset, as before.
+
 ## 0.7.0 · 2026-12-23
 
 - **Your Claude directs faster.** It works on one film at a time and picks up where it left off on that film, so it no longer re-reads the whole project before every task (only what changed since). Moson tells it which model to use for light work such as recording voices.
