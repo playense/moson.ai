@@ -3,6 +3,11 @@
 The app that connects your own Claude and your own Blender to your Moson account. Version in `desktop/VERSION`;
 each version below becomes the GitHub release notes (scripts/publish_helper.sh).
 
+## 0.7.0 · 2026-12-23
+
+- **Your Claude directs faster.** It works on one film at a time and picks up where it left off on that film, so it no longer re-reads the whole project before every task (only what changed since). Moson tells it which model to use for light work such as recording voices.
+- It changes files in place instead of rewriting them, reads several files at once, and searches a film's files, so each task takes fewer and smaller steps.
+
 ## 0.6.5 · 2026-12-14
 
 - **Sign in to Claude works again.** It opens Terminal with Anthropic's sign-in straight away (it did nothing on some Macs). Install Claude Code opens the same way. If Terminal can't open, the helper says what to run.
