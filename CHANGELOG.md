@@ -3,6 +3,10 @@
 The app that connects your own Claude and your own Blender to your Moson account. Version in `desktop/VERSION`;
 each version below becomes the GitHub release notes (scripts/publish_helper.sh).
 
+## 0.7.2 · 2026-12-27
+
+- **Your computer stays awake while your film is being made.** It no longer goes to sleep between steps or while your Claude is thinking, in Fast mode too. When the film is done, or waits for you, it sleeps as usual. On a laptop, keep the lid open: closing it still puts it to sleep.
+
 ## 0.7.1 · 2026-12-24
 
 - **Several films at once.** Your Claude now works on every film that's waiting, each in its own session, at the same time: a message on one film no longer waits for another film's step to finish. With more than one computer, the films are shared between them. A computer that's short of memory takes no new film until it has room. When your Claude plan reaches its usage limit, they all wait for it to reset, as before.
